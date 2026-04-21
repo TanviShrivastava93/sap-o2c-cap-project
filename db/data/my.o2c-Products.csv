@@ -1,0 +1,8 @@
+ID,code,name,description,price,stock,unit
+p1000001-0000-0000-0000-000000000001,LAPTOP-PRO,Laptop Pro 15,High-performance business laptop 15 inch,85000,50,EA
+p1000001-0000-0000-0000-000000000002,MONITOR-27,Monitor 27 FHD,27-inch Full HD IPS monitor,18000,80,EA
+p1000001-0000-0000-0000-000000000003,KEYBOARD-WL,Wireless Keyboard,Ergonomic wireless keyboard,3500,200,EA
+p1000001-0000-0000-0000-000000000004,MOUSE-WL,Wireless Mouse,Optical wireless mouse,1800,200,EA
+p1000001-0000-0000-0000-000000000005,DOCKING-ST,Docking Station,Universal USB-C docking station,12000,40,EA
+p1000001-0000-0000-0000-000000000006,HEADSET-BT,Bluetooth Headset,Noise-cancelling Bluetooth headset,6500,100,EA
+p1000001-0000-0000-0000-000000000007,WEBCAM-4K,4K Webcam,4K resolution business webcam,9000,60,EA

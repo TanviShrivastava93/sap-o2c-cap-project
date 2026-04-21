@@ -1,0 +1,43 @@
+_schema-version: "3.1"
+ID: o2c-cap
+description: Order-to-Cash CAP Application
+version: 1.0.0
+
+modules:
+
+  - name: o2c-cap-srv
+    type: nodejs
+    path: .
+    parameters:
+      buildpack: nodejs_buildpack
+      disk-quota: 512M
+      memory: 256M
+    build-parameters:
+      builder: npm
+      ignore:
+        - .env
+        - node_modules/
+    requires:
+      - name: o2c-cap-db
+    provides:
+      - name: srv-api
+        properties:
+          srv-url: ${default-url}
+
+  - name: o2c-cap-db-deployer
+    type: hdb
+    path: db
+    parameters:
+      buildpack: nodejs_buildpack
+    requires:
+      - name: o2c-cap-db
+
+resources:
+
+  - name: o2c-cap-db
+    type: com.sap.xs.hdi-container
+    parameters:
+      service: hana
+      service-plan: hdi-shared
+    properties:
+      hdi-service-name: ${service-name}

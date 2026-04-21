@@ -1,0 +1,6 @@
+ID,name,email,phone,address,creditLimit
+c1000001-0000-0000-0000-000000000001,Reliance Industries,procurement@reliance.com,+91-9000000001,"Maker Chambers IV, Nariman Point, Mumbai",500000
+c1000001-0000-0000-0000-000000000002,Tata Consultancy Services,supply@tcs.com,+91-9000000002,"TCS House, Raveline St, Fort, Mumbai",300000
+c1000001-0000-0000-0000-000000000003,Infosys Limited,purchase@infosys.com,+91-9000000003,"Electronics City, Hosur Road, Bengaluru",250000
+c1000001-0000-0000-0000-000000000004,Wipro Technologies,orders@wipro.com,+91-9000000004,"Doddakannelli, Sarjapur Road, Bengaluru",200000
+c1000001-0000-0000-0000-000000000005,HCL Technologies,buying@hcl.com,+91-9000000005,"806, Siddharth, 96 Nehru Place, New Delhi",150000
